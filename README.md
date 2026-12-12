@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Udio is an AI music generation platform creating songs with vocals, instrumentation, and remixing capabilities. As of May 2026 Udio does NOT publish a public developer API. Production integrations are limited to consumer web/app surfaces; programmatic access is not supported.
+Udio is an AI‑driven music generation platform that enables users to create, remix, and share original songs with vocal and instrumental tracks in seconds. The service offers a web‑based interface and mobile apps where creators can customize genre, mood, tempo, and instrumentation, leveraging proprietary deep‑learning models. While Udio provides a rich consumer experience, it does not expose a public developer API for programmatic access as of December 2026; integrations are limited to the official web and app front‑ends.
 
 **Areas:** Artificial Intelligence · Music Generation · Audio · Generative · Songs · Music
 
@@ -72,15 +72,20 @@ Udio is an AI music generation platform creating songs with vocals, instrumentat
 
 Everything profiled for Udio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/udio/](https://apis.io/providers/udio/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Udio Public API](https://apis.io/apis/udio/udio-public-api/) — Udio does not currently offer a public API. The documentation states the API is not available.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Udio Domain Security](https://apis.io/security/udio/udio-domain-security/)
+- [Udio Vulnerability Disclosure](https://apis.io/security/udio/udio-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -105,20 +110,24 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.udio.com/)
+- [Documentation](https://help.udio.com/)
+- [Support](https://help.udio.com/en/)
 - [Blog](https://www.udio.com/blog)
+- [Terms of service](https://www.udio.com/terms-of-service)
+- [Privacy policy](https://www.udio.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 5.2** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 4.1** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
 **Agent readiness 0.6** — human-only
 
@@ -143,8 +152,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.5** — AI & Biometrics
+**Regulatory alignment 0.0** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/udio/](https://apis.io/providers/udio/).
 
