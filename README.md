@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Udio is an AI‑driven music generation platform that enables users to create, remix, and share original songs with vocal and instrumental tracks in seconds. The service offers a web‑based interface and mobile apps where creators can customize genre, mood, tempo, and instrumentation, leveraging proprietary deep‑learning models. While Udio provides a rich consumer experience, it does not expose a public developer API for programmatic access as of December 2026; integrations are limited to the official web and app front‑ends.
+Udio is an AI‑driven music generation platform that lets creators produce, remix, and share original songs with vocal and instrumental tracks in seconds. The web‑based service and mobile apps allow users to customize genre, mood, tempo, and instrumentation using proprietary deep‑learning models. While offering a rich consumer experience, Udio does not provide a public developer API for programmatic access as of December 2026; integrations remain limited to the official web and app front‑ends. The platform emphasizes ease of use, rapid content creation, and high‑quality AI‑generated music for creators, marketers, and developers seeking royalty‑free audio content.
 
 **Areas:** Artificial Intelligence · Music Generation · Audio · Generative · Songs · Music
 
@@ -111,6 +111,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.udio.com/)
 - [Documentation](https://help.udio.com/)
+- [Pricing](https://www.udio.com/pricing)
 - [Support](https://help.udio.com/en/)
 - [Blog](https://www.udio.com/blog)
 - [Terms of service](https://www.udio.com/terms-of-service)
